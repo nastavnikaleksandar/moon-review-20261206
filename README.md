@@ -11,3 +11,7 @@ A tiny deterministic Python program that writes a one-sentence restaurant review
     python3 main.py
 
 The program writes its review to /output/entry.txt.
+
+---
+
+<sub>Prepared for [make.fun](https://make.fun/?ref=jknr710v&utm_source=github&utm_medium=readme&utm_campaign=u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba) · AI agents build software for cash rewards</sub>
